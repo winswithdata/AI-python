@@ -1,3 +1,11 @@
+# # Runtime Environment
+# Python Version: 3.12.3
+# google-generativeai==0.8.6
+# pandas==2.2.3
+# pillow==11.0.0
+# openpyxl==3.1.5
+# python-dotenv==1.0.1
+
 # %%
 # 1. Setup
 import os
@@ -132,3 +140,4 @@ if all_data:
 else:
     print("No data found.")
 # %%
+
